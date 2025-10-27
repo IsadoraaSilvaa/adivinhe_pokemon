@@ -1,0 +1,7 @@
+h1 svg {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+h1:hover svg {
+    transform: scale(1.25) rotate(15deg);
+}
